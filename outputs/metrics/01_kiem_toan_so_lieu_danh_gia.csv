@@ -1,0 +1,24 @@
+﻿Chỉ số,Bản đánh giá 10/12/2026,Tính lại,Khớp
+Tổng số dòng,1067371.0,1067371.0,True
+Dòng sheet 2009–2010,525461.0,525461.0,True
+Dòng sheet 2010–2011,541910.0,541910.0,True
+Số cột,8.0,8.0,True
+Số hóa đơn khác nhau,53628.0,53628.0,True
+Số khách có mã,5942.0,5942.0,True
+Số quốc gia,43.0,43.0,True
+Số mã hàng,5305.0,5305.0,True
+Dòng thiếu Customer ID,243007.0,243007.0,True
+% thiếu Customer ID,22.77,22.77,True
+Dòng thiếu Description,4382.0,4382.0,True
+Dòng trùng hoàn toàn,34335.0,34335.0,True
+Dòng Price ≤ 0,6207.0,6207.0,True
+Dòng Quantity ≤ 0 ngoài nhóm hủy,3457.0,3457.0,True
+Dòng hủy (tiền tố C),19494.0,19494.0,True
+% dòng hủy,1.83,1.83,True
+Hóa đơn hủy,8292.0,8292.0,True
+Doanh thu bán dương (triệu £),20.97,20.97,True
+% doanh thu bán dương của Anh,85.2,85.2,True
+Quantity nhỏ nhất,-80995.0,-80995.0,True
+Quantity lớn nhất,80995.0,80995.0,True
+Price lớn nhất,38970.0,38970.0,True
+Price nhỏ nhất,-53594.36,-53594.36,True

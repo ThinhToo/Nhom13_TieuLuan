@@ -1,0 +1,5 @@
+﻿url,ma_http,so_lan_goi,nguon,thoi_diem,tep,so_ban_ghi
+https://date.nager.at/api/v3/PublicHolidays/2009/GB,200,1,api,2026-12-18T13:05:09,nager_GB_2009_2026-12-18.json,13
+https://date.nager.at/api/v3/PublicHolidays/2010/GB,200,1,api,2026-12-18T13:05:10,nager_GB_2010_2026-12-18.json,13
+https://date.nager.at/api/v3/PublicHolidays/2011/GB,200,1,api,2026-12-18T13:05:11,nager_GB_2011_2026-12-18.json,13
+https://api.frankfurter.dev/v1/2009-12-01..2011-12-09?base=GBP&symbols=EUR%2CUSD,200,1,api,2026-12-18T13:05:13,frankfurter_GBP_EUR_USD_2009-12-01_2011-12-09_2026-12-18.json,523
