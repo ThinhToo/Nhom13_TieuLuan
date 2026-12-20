@@ -1,4 +1,0 @@
-﻿Nguồn,"Đơn vị cung cấp, đường dẫn",Phương thức,Ngày truy cập,Số dòng × cột,Giấy phép
-1. Online Retail II (dữ liệu chính),UCI Machine Learning Repository – https://doi.org/10.24432/C5CG6D,Tải tệp xlsx (tệp đã tải sẵn; chỉ tính là nguồn thứ hai theo mẫu A4),Trang UCI: 13/12/2026 (bản in uci.pdf) và 18/12/2026 (kiểm tra trực tuyến),"1,067,371 × 8 (2 sheet)",CC BY 4.0
-2. Ngày lễ Anh,Nager.Date – https://date.nager.at/api/v3/PublicHolidays/{năm}/GB,"API REST bằng code (requests, timeout, raise_for_status, thử lại 3 lần, time.sleep)",2026-12-18,39 × 9,Mã nguồn MIT (github.com/nager/Nager.Date)
-"3. Tỷ giá GBP/EUR, GBP/USD",Frankfurter (tỷ giá tham chiếu ECB) – https://api.frankfurter.dev/v1/,API REST bằng code (như trên),2026-12-18,523 × 3,Mã nguồn MIT (github.com/lineofflight/frankfurter); dữ liệu ECB
